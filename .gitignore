@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated analysis outputs and figures
+*_out/
+figures/*.pdf
+figures/*.png
+figures/*.jpg
+figures/*.jpeg
+figures/*.tif
+
+# generated outputs
+output/*
+!output/.gitkeep
